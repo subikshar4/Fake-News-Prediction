@@ -1,0 +1,14 @@
+.venv/
+.venv-1/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+dataset/*.csv
+models/*.pkl
+outputs/*.png
+outputs/*.csv
+outputs/*.json
+!dataset/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
